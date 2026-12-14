@@ -163,6 +163,7 @@ Maintained by [MpegFlow](https://www.mpegflow.com). Vendor-neutral on purpose: a
 - [SubtitleEdit](https://github.com/SubtitleEdit/subtitleedit) - Cross-platform subtitle editor.
 - [Aegisub](https://aegisub.org/) - Veteran subtitle editing tool.
 - [Eyevinn SubKit](https://github.com/Eyevinn/subkit) - Subtitle handling library from Eyevinn.
+- [Kit HLS WebVTT timestamp map readback](https://kit.chcbz.net/tools/hls-webvtt-timestamp-map-readback/) - Maps a local cue time through X-TIMESTAMP-MAP to a 90 kHz MPEGTS value and flags 33-bit rollover.
 
 ---
 
